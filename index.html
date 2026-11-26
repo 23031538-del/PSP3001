@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arquitectura PSP-3001</title>
+
+<style>
+
+:root{
+    --primary:#0066cc;
+    --secondary:#1a1a1a;
+    --bg:#f5f7fa;
+    --card:#ffffff;
+    --text:#333;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial, sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+}
+
+header{
+    background:linear-gradient(135deg,#0047ab,#008cff);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+header p{
+    max-width:800px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+nav ul{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    list-style:none;
+}
+
+nav a{
+    display:block;
+    padding:15px;
+    text-decoration:none;
+    color:#222;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:var(--primary);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:60px 0;
+}
+
+.card{
+    background:var(--card);
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    margin-top:20px;
+}
+
+h2{
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+h3{
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+.specs{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.spec{
+    background:white;
+    border-left:5px solid var(--primary);
+    padding:20px;
+    border-radius:8px;
+}
+
+.architecture{
+    text-align:center;
+    background:#eef4ff;
+    padding:20px;
+    border-radius:10px;
+    font-family:monospace;
+    overflow:auto;
+}
+
+footer{
+    background:#111;
+    color:white;
+    padding:30px;
+    text-align:center;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2rem;
+}
+
+nav ul{
+    flex-direction:column;
+}
+
+}
+
+@media (prefers-color-scheme: dark){
+
+body{
+    background:#121212;
+    color:#e0e0e0;
+}
+
+.card{
+    background:#1f1f1f;
+}
+
+nav{
+    background:#1b1b1b;
+}
+
+nav a{
+    color:white;
+}
+
+.architecture{
+    background:#252525;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<h1>Arquitectura de la PSP-3001</h1>
+
+<p>
+Análisis técnico de hardware, software y arquitectura interna de la consola
+PlayStation Portable PSP-3001.
+</p>
+
+</header>
+
+<nav>
+
+<ul>
+<li><a href="#historia">Historia</a></li>
+<li><a href="#arquitectura">Arquitectura</a></li>
+<li><a href="#cpu">CPU</a></li>
+<li><a href="#mips">MIPS R4000</a></li>
+<li><a href="#gpu">GPU</a></li>
+<li><a href="#memoria">Memoria</a></li>
+<li><a href="#so">Sistema Operativo</a></li>
+<li><a href="#bibliografia">Bibliografía</a></li>
+</ul>
+
+</nav>
+
+<div class="container">
+
+<section id="historia">
+
+<h2>Historia de la PSP</h2>
+
+<div class="card">
+
+<p>
+La PlayStation Portable (PSP) fue la primera consola portátil desarrollada por Sony.
+Su objetivo era ofrecer una experiencia cercana a una consola doméstica en un dispositivo
+portátil, incorporando capacidades multimedia, conectividad Wi-Fi y reproducción de vídeo.
+</p>
+
+</div>
+
+</section>
+
+<section id="arquitectura">
+
+<h2>Arquitectura General</h2>
+
+<div class="card">
+
+<div class="architecture">
+
+<pre>
+
+                  PSP-3001
+
+                      │
+
+      ┌───────────────┼───────────────┐
+
+      │               │               │
+
+   CPU Allegrex      GPU        Media Engine
+
+      │               │               │
+
+      └───────────────┼───────────────┘
+
+                      │
+
+                    RAM
+
+                      │
+
+               UMD / Flash
+
+</pre>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="cpu">
+
+<h2>CPU Allegrex</h2>
+
+<div class="card">
+
+<p>
+La PSP utiliza un procesador denominado Allegrex,
+basado en la arquitectura MIPS R4000.
+Está optimizado para el bajo consumo energético y para ejecutar videojuegos
+de forma eficiente.
+</p>
+
+<h3>Características</h3>
+
+<ul>
+<li>Arquitectura MIPS.</li>
+<li>Hasta 333 MHz.</li>
+<li>32 bits.</li>
+<li>Diseñado para dispositivos portátiles.</li>
+<li>Soporte multimedia avanzado.</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="mips">
+
+<h2>Arquitectura MIPS R4000</h2>
+
+<div class="card">
+
+<p>
+El R4000 fue uno de los procesadores más importantes de la familia MIPS.
+Su diseño está basado en la filosofía RISC (Reduced Instruction Set Computer),
+que busca utilizar instrucciones simples ejecutadas a gran velocidad.
+</p>
+
+<h3>Características destacadas</h3>
+
+<ul>
+<li>Diseño RISC.</li>
+<li>Pipeline de procesamiento.</li>
+<li>32 registros generales.</li>
+<li>Memoria caché.</li>
+<li>Alto rendimiento por watt.</li>
+</ul>
+
+<p>
+La CPU Allegrex hereda muchos conceptos del R4000, adaptándolos al entorno portátil de la PSP.
+</p>
+
+</div>
+
+</section>
+
+<section id="gpu">
+
+<h2>Graphics Engine (GPU)</h2>
+
+<div class="card">
+
+<p>
+La GPU de la PSP es responsable de generar gráficos tridimensionales,
+texturas, luces y efectos visuales utilizados por los videojuegos.
+</p>
+
+<div class="specs">
+
+<div class="spec">
+<h3>Renderizado 3D</h3>
+<p>Procesamiento de entornos tridimensionales.</p>
+</div>
+
+<div class="spec">
+<h3>Texturas</h3>
+<p>Aplicación de materiales y detalles visuales.</p>
+</div>
+
+<div class="spec">
+<h3>Iluminación</h3>
+<p>Simulación de luces y sombras.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="memoria">
+
+<h2>Memoria</h2>
+
+<div class="card">
+
+<div class="specs">
+
+<div class="spec">
+<h3>RAM</h3>
+<p>64 MB</p>
+</div>
+
+<div class="spec">
+<h3>eDRAM</h3>
+<p>Memoria dedicada para gráficos.</p>
+</div>
+
+<div class="spec">
+<h3>Memory Stick</h3>
+<p>Almacenamiento externo.</p>
+</div>
+
+<div class="spec">
+<h3>Flash</h3>
+<p>Firmware del sistema.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="so">
+
+<h2>Sistema Operativo PSP</h2>
+
+<div class="card">
+
+<p>
+La PSP utiliza un sistema operativo propietario desarrollado por Sony,
+encargado de administrar los recursos del hardware y ejecutar aplicaciones.
+</p>
+
+<h3>Cross Media Bar (XMB)</h3>
+
+<ul>
+<li>Game</li>
+<li>Music</li>
+<li>Video</li>
+<li>Photo</li>
+<li>Network</li>
+<li>Settings</li>
+</ul>
+
+<h3>Proceso de arranque</h3>
+
+<div class="architecture">
+
+<pre>
+Power On
+   ↓
+Boot ROM
+   ↓
+Firmware
+   ↓
+Kernel
+   ↓
+XMB
+   ↓
+Usuario
+</pre>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="bibliografia">
+
+<h2>Bibliografía</h2>
+
+<div class="card">
+
+<ul>
+<li>Copetti, R. - PSP Architecture.</li>
+<li>Handheld Database - PSP-3000.</li>
+<li>Retro Catalog - PSP-3000 Specifications.</li>
+<li>Wikipedia - PSP 3000.</li>
+<li>Hennessy & Patterson - Computer Architecture.</li>
+</ul>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+<p>
+Proyecto académico sobre la arquitectura de la Sony PSP-3001
+</p>
+
+</footer>
+
+</body>
+</html>
