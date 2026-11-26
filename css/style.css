@@ -27,7 +27,7 @@ body{
 header{
     background:linear-gradient(135deg,#003e99,#0078ff);
     color:white;
-    padding:100px 20px;
+    padding:90px 20px;
     text-align:center;
 }
 
@@ -44,9 +44,9 @@ header p{
 nav{
     position:sticky;
     top:0;
+    z-index:1000;
     background:white;
     box-shadow:var(--shadow);
-    z-index:1000;
 }
 
 nav ul{
@@ -57,10 +57,10 @@ nav ul{
 }
 
 nav a{
+    display:block;
+    padding:18px;
     text-decoration:none;
     color:#222;
-    padding:18px;
-    display:block;
     font-weight:600;
 }
 
@@ -79,7 +79,7 @@ section{
 }
 
 .card{
-    background:white;
+    background:var(--card);
     border-radius:15px;
     padding:30px;
     box-shadow:var(--shadow);
@@ -98,7 +98,6 @@ h3{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
     gap:20px;
-    margin-top:20px;
 }
 
 .spec-item{
@@ -111,37 +110,34 @@ h3{
 .diagram{
     display:flex;
     justify-content:center;
-    align-items:center;
+    gap:20px;
+    margin-top:20px;
     flex-wrap:wrap;
-    gap:30px;
-    margin-top:30px;
 }
 
 .block{
     background:#0056d6;
     color:white;
     padding:20px;
-    border-radius:12px;
+    border-radius:10px;
     min-width:180px;
     text-align:center;
-    box-shadow:var(--shadow);
 }
 
 .timeline{
     display:flex;
-    flex-wrap:wrap;
     justify-content:center;
+    flex-wrap:wrap;
     gap:15px;
-    margin-top:25px;
+    margin-top:20px;
 }
 
 .timeline div{
     background:#eef4ff;
     padding:15px;
     border-radius:10px;
-    min-width:130px;
+    min-width:120px;
     text-align:center;
-    font-weight:600;
 }
 
 footer{
@@ -152,14 +148,62 @@ footer{
     margin-top:50px;
 }
 
+/* IMÁGENES */
+
+.responsive-image{
+    display:block;
+    margin:25px auto;
+    width:100%;
+    height:auto;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.motherboard-image{
+    max-width:850px;
+}
+
+.image-caption{
+    text-align:center;
+    color:#666;
+    font-style:italic;
+}
+
+/* MÓVILES */
+
 @media(max-width:768px){
 
-header h1{
-    font-size:2rem;
-}
+    header h1{
+        font-size:2rem;
+    }
 
-.diagram{
-    flex-direction:column;
-}
+    nav ul{
+        flex-direction:column;
+    }
 
+    nav a{
+        text-align:center;
+    }
+
+    .container{
+        width:95%;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .spec-grid{
+        grid-template-columns:1fr;
+    }
+
+    .diagram{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .timeline{
+        flex-direction:column;
+        align-items:center;
+    }
 }
