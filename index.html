@@ -12,70 +12,30 @@
 
 <body>
 
-<header>
+    <header>
+        <h1>Arquitectura de la Sony PSP-3001</h1>
 
-    <div class="header-logos">
+        <p>
+            Investigación técnica sobre la arquitectura interna,
+            procesadores, memoria, sistema operativo y componentes
+            fundamentales de la PlayStation Portable modelo 3001.
+        </p>
+    </header>
 
-        <img
-            src="img/tecnm-header-1.webp"
-            alt="Tecnológico Nacional de México"
-            class="logo-tecnm">
-
-        <div class="header-content">
-
-            <h1>Arquitectura de la Sony PSP-3001</h1>
-
-            <p>
-                Investigación técnica sobre la arquitectura interna,
-                procesadores, memoria, sistema operativo y componentes
-                fundamentales de la PlayStation Portable modelo 3001.
-            </p>
-
-        </div>
-
-        <img
-            src="img/cropped-FAV.webp"
-            alt="Instituto Tecnológico de Celaya"
-            class="logo-itc">
-
-    </div>
-
-</header>
-
-
-<nav>
-
-    <button class="menu-toggle" onclick="toggleMenu()">
-        ☰ Menú
-    </button>
-
-    <ul id="menu">
-
-<li><a href="#historia" onclick="toggleMenu()">Historia</a></li>
-
-<li><a href="#especificaciones" onclick="toggleMenu()">Especificaciones</a></li>
-
-<li><a href="#arquitectura" onclick="toggleMenu()">Arquitectura</a></li>
-
-<li><a href="#placa" onclick="toggleMenu()">Placa Base</a></li>
-
-<li><a href="#cpu" onclick="toggleMenu()">CPU</a></li>
-
-<li><a href="#mips" onclick="toggleMenu()">MIPS R4000</a></li>
-
-<li><a href="#gpu" onclick="toggleMenu()">GPU</a></li>
-
-<li><a href="#memoria" onclick="toggleMenu()">Memoria</a></li>
-
-<li><a href="#so" onclick="toggleMenu()">Sistema Operativo</a></li>
-
-<li><a href="#bibliografia" onclick="toggleMenu()">Bibliografía</a></li>
-
-<li><a href="#creditos" onclick="toggleMenu()">Equipo</a></li>
-
-    </ul>
-
-</nav>
+    <nav>
+        <ul>
+            <li><a href="#historia">Historia</a></li>
+            <li><a href="#especificaciones">Especificaciones</a></li>
+            <li><a href="#arquitectura">Arquitectura</a></li>
+            <li><a href="#placa">Placa Base</a></li>
+            <li><a href="#cpu">CPU</a></li>
+            <li><a href="#mips">MIPS R4000</a></li>
+            <li><a href="#gpu">GPU</a></li>
+            <li><a href="#memoria">Memoria</a></li>
+            <li><a href="#so">Sistema Operativo</a></li>
+            <li><a href="#bibliografia">Bibliografía</a></li>
+        </ul>
+    </nav>
 
     <div class="container">
 
@@ -99,9 +59,10 @@
                 <br>
 
                 <!-- IMAGEN 1 -->
-<img src="img/vista-externa-psp.jpg"
-     alt="Vista exterior PSP-3001"
-     class="responsive-image motherboard-image">
+
+                <img src="img/vista-externa-psp.jpg"
+                    alt="Vista exterior PSP-3001"
+                    class="responsive-image">
 
                 <p class="image-caption">
                     Figura 1. Vista general y ubicación de componentes externos de la PSP-3001.
@@ -156,44 +117,72 @@
             </div>
 
         </section>
+<!-- ARQUITECTURA -->
 
-        <!-- ARQUITECTURA -->
+<section id="arquitectura">
 
-        <section id="arquitectura">
+    <div class="card">
 
-            <div class="card">
+        <h2>Arquitectura General</h2>
 
-                <h2>Arquitectura General</h2>
+        <p>
+            La PSP-3001 utiliza una arquitectura compuesta por diversos
+            subsistemas especializados que colaboran para ejecutar videojuegos,
+            contenido multimedia y servicios de red.
+        </p>
 
-                <p>
-                    La PSP-3001 utiliza una arquitectura compuesta por diversos
-                    subsistemas especializados que colaboran para ejecutar videojuegos,
-                    contenido multimedia y servicios de red.
-                </p>
+        <div class="diagram">
 
-                <div class="diagram">
-
-                    <div class="block">
-                        CPU Allegrex
-                    </div>
-
-                    <div class="block">
-                        Graphics Engine
-                    </div>
-
-                    <div class="block">
-                        Media Engine
-                    </div>
-
-                    <div class="block">
-                        RAM 64 MB
-                    </div>
-
-                </div>
-
+            <div class="block">
+                CPU Allegrex
             </div>
 
-        </section>
+            <div class="block">
+                Graphics Engine
+            </div>
+
+            <div class="block">
+                Media Engine
+            </div>
+
+            <div class="block">
+                RAM 64 MB
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VIDEO -->
+
+<section id="video">
+
+    <div class="card">
+
+        <h2>Video Explicativo</h2>
+
+        <p>
+            A continuación se presenta un video complementario
+            relacionado con la arquitectura de la PlayStation Portable (PSP)
+            y el funcionamiento de sus componentes principales mediante
+            una maqueta interactiva desarrollada por el equipo.
+        </p>
+
+        <div class="video-container">
+
+            <iframe
+                src="https://youtu.be/M8RfAYIS7a4?si=IBdQJPFmhCVKhI9D"
+                title="Video Explicativo PSP-3001"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
 
         <!-- PLACA BASE -->
 
@@ -395,7 +384,7 @@
                     </li>
 
                     <li>
-                        Hennessy, J. & Patterson, D. Computer Architecture.
+                        Hennessy, J., & Patterson, D. Computer Architecture.
                     </li>
 
                     <li>
@@ -405,41 +394,6 @@
                     <li>
                         Sony Computer Entertainment Documentation.
                     </li>
-
-                </ul>
-
-            </div>
-
-        </section>
-
-        <!-- CREDITOS -->
-
-        <section id="creditos">
-
-            <div class="card">
-
-                <h2>Datos del Proyecto</h2>
-
-                <h3>Arquitectura de Computadoras</h3>
-
-                <p>
-                    Investigación académica sobre la arquitectura de la consola
-                    Sony PlayStation Portable modelo PSP-3001.
-                </p>
-
-                <br>
-
-                <h3>Equipo 3</h3>
-
-                <ul>
-
-                    <li>23031538 - Mendoza Caballero Diego</li>
-
-                    <li>23030442 - Nieto Arriaga José Cruz</li>
-
-                    <li>23030197 - Torres Aguilar Fátima Guadalupe</li>
-
-                    <li>22031256 - Rivera Gómez Josue Kevin</li>
 
                 </ul>
 
@@ -457,18 +411,5 @@
 
     </footer>
 
-    <script>
-
-        function toggleMenu() {
-
-            const menu = document.getElementById("menu");
-
-            menu.classList.toggle("show");
-
-        }
-
-    </script>
-
 </body>
-
 </html>

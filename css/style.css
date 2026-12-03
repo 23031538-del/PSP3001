@@ -114,6 +114,34 @@ nav a:hover{
     margin:auto;
 }
 
+/* ========================= */
+/* VIDEO YOUTUBE */
+/* ========================= */
+
+.video-container{
+    position:relative;
+    width:100%;
+    padding-top:56.25%; /* Relación 16:9 */
+    margin-top:20px;
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.video-container iframe{
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    border:none;
+}
+
+#video p{
+    margin-bottom:20px;
+}
 section{
     margin:50px 0;
 }
