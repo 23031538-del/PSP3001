@@ -40,6 +40,27 @@ header p{
     max-width:800px;
     margin:auto;
 }
+.header-logos{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+}
+
+.header-content{
+    flex:1;
+    text-align:center;
+}
+
+.logo-tecnm{
+    max-width:280px;
+    height:auto;
+}
+
+.logo-itc{
+    max-width:180px;
+    height:auto;
+}
 
 nav{
     position:sticky;
@@ -67,7 +88,26 @@ nav a{
 nav a:hover{
     color:var(--primary);
 }
+.menu-toggle{
 
+    display:none;
+
+    width:100%;
+
+    padding:15px;
+
+    background:#0056d6;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    font-weight:bold;
+}
 .container{
     width:90%;
     max-width:1200px;
@@ -170,19 +210,43 @@ footer{
 }
 
 /* MÓVILES */
-
 @media(max-width:768px){
 
     header h1{
         font-size:2rem;
     }
 
-    nav ul{
+    .header-logos{
         flex-direction:column;
     }
 
+    .logo-tecnm{
+        max-width:220px;
+    }
+
+    .logo-itc{
+        max-width:140px;
+    }
+
+    .header-content{
+        order:2;
+    }
+
+.menu-toggle{
+    display:block;
+}
+
+nav ul{
+    display:none;
+}
+
+nav ul.show{
+    display:flex;
+}
+
     nav a{
         text-align:center;
+        border-top:1px solid #ddd;
     }
 
     .container{
@@ -206,4 +270,6 @@ footer{
         flex-direction:column;
         align-items:center;
     }
+
 }
+
